@@ -17,16 +17,6 @@ Machine-Learning-Templates/
 │   ├── decision_tree/
 │   └── random_forest/
 │
-├── classification/
-│   ├── logistic_regression/
-│   ├── svm/
-│   ├── random_forest/
-│   └── neural_network/
-│
-├── clustering/
-│   ├── kmeans/
-│   └── dbscan/
-│
 ├── requirements.txt
 └── README.md
 ```
@@ -43,19 +33,6 @@ Machine-Learning-Templates/
 * Support Vector Regression (SVR)
 * Decision Tree Regression
 * Random Forest Regression
-
-### Classification
-
-* Logistic Regression
-* Support Vector Machines
-* Decision Trees
-* Random Forest
-* Neural Networks
-
-### Clustering
-
-* K-Means Clustering
-* DBSCAN
 
 ---
 
@@ -148,7 +125,6 @@ jupyter notebook notebook.ipynb
 * Pandas
 * Scikit-Learn
 * Matplotlib
-* Jupyter Notebook
 
 ---
 
